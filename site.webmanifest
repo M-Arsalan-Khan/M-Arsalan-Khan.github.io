@@ -1,0 +1,12 @@
+{
+  "name": "Muhammad Arsalan Khan — Branch Service Officer at UBL",
+  "short_name": "M. A. Khan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071633",
+  "theme_color": "#071633",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
